@@ -1,0 +1,18 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python-envs.pythonProjects": [],
+
+    // ✅ Set your correct Python interpreter
+    "python.defaultInterpreterPath": "D:\\Python312\\python.exe",
+
+    // ✅ Help VS Code (Pylance) find TensorFlow, Keras, etc.
+    "python.analysis.extraPaths": [
+        "D:\\PythonPackages",
+        "D:\\Python312\\Lib\\site-packages"
+    ],
+
+    // ✅ Better IntelliSense and import detection
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.diagnosticMode": "workspace",
+    "python.analysis.useLibraryCodeForTypes": true
+}

@@ -1,0 +1,10 @@
+# Ignore dataset and large files
+dataset/
+models/
+results/
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+*.wav
+*.h5
+.DS_Store
